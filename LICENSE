@@ -1,0 +1,58 @@
+MIT License
+
+Copyright (c) 2026 DDOI Authors
+Copyright (c) 2023 CSD Authors
+Copyright (c) 2019 Horizon Robotics Inc.
+Copyright (c) 2016-2017 OpenAI
+
+This license covers the DDOI source code. Parts of this repository come from
+other projects and keep their own licenses. All of them were modified:
+
+  baselines/
+      OpenAI Baselines, https://github.com/openai/baselines
+      MIT, Copyright (c) 2017 OpenAI
+
+  envs/ant/*.py
+      OpenAI Gym robotics envs, https://github.com/openai/gym
+      MIT, Copyright (c) 2016 OpenAI
+
+  overall structure
+      CSD-manipulation, https://github.com/seohongpark/CSD-manipulation,
+      after MUSIC, https://github.com/ruizhaogit/music
+      MIT, Copyright (c) 2019 Horizon Robotics Inc.
+
+  envs/ant/assets/*.xml
+      google-research/dads, https://github.com/google-research/dads,
+      envs/assets/ant.xml
+      Apache-2.0, Copyright (c) 2019 Google LLC
+
+  envs/humanoid/humanoid_base.py
+      google-research/dads, https://github.com/google-research/dads,
+      envs/gym_mujoco/humanoid.py
+      Apache-2.0, Copyright (c) 2019 Google LLC
+
+  envs/humanoid/assets/*.xml
+      google-deepmind/mujoco, https://github.com/google-deepmind/mujoco,
+      model/humanoid/humanoid.xml
+      Apache-2.0, Copyright (c) 2021 DeepMind Technologies Limited
+
+The Apache-2.0 license text is in LICENSE_APACHE. Each Apache-2.0 file keeps
+its original header and carries a notice that the DDOI authors modified it.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
